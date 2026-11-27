@@ -1,5 +1,7 @@
 # FedUp
 
+[![Угостить разработчика кофе / Buy me a coffee](https://img.shields.io/badge/Support-Buy%20me%20a%20coffee-7055a5?style=flat-square&logo=buymeacoffee&logoColor=white)](https://mirv.top/support/)
+
 **FedUp** is an early-stage, open-source project for a self-hosted, cross-platform private network tunnel for personal and family use.
 
 > Status (10 Nov 2026): **experimental Android-to-VPS IPv4 Internet path implemented, not physically accepted**. Isolated Linux CI verifies genuine HTTP/2, IPv4 SNAT, DNS and device revocation. An opt-in Caddy HTTPS edge uses cryptographically signed device initialization and one-time application proof **without a public TLS client CertificateRequest**. Its public homepage may be a separate real Caddy site; protected URLs and ordinary unknown URLs now produce identical anonymous 404 responses. Android still accepts server, username and password. **Not production-safe:** disposable online CA, no complete crash kill switch, no real Android-to-VPS acceptance, no stable signed APK and no measured passive DPI resistance.
@@ -129,4 +131,4 @@ FedUp is intended to be distributed under **GNU GPL-3.0-only**. See [LICENSE](LI
 
 Если проект оказался полезен, вы можете добровольно поддержать его развитие. / If this project is useful to you, you can voluntarily support its development.
 
-[![Угостить разработчика кофе / Buy me a coffee](https://img.shields.io/badge/Support-Buy%20me%20a%20coffee-7055a5?style=flat-square&logo=buymeacoffee&logoColor=white)](https://mirv.top/support/)
+[Страница поддержки / Support page](https://mirv.top/support/)
